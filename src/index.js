@@ -50,7 +50,7 @@ async function handleUpdate(update, env) {
       [
         [
           { text: "👋 Salimia", callback_data: "greet" },
-          { text: "ℹ️ Taarifa", callback_data: "info" },
+          { text: "🤝 Taarifa", callback_data: "info" },
         ],
       ]
     );
